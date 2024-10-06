@@ -1,0 +1,1 @@
+[Home](https://github.com/C0mplexity0/tiny-games/wiki)
