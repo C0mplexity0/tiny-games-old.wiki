@@ -1,7 +1,7 @@
 # Overview
 
-[Home](https://github.com/C0mplexity0/tiny-games/wiki)
+[Home](Home)
 
-[Setting Up](https://github.com/C0mplexity0/tiny-games/wiki/Setting-Up)
+[Setting Up](Setting-Up)
 
-[Configuring game.json](https://github.com/C0mplexity0/tiny-games/wiki/Configuring-game.json)
+[Configuring game.json](Configuring-game.json)
