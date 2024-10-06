@@ -1,3 +1,13 @@
+## Importing the script
+You can use the following code to import the App API script:
+
+```js
+import tinyGames from "/tiny-games/scripts/games/tiny-games.app.mjs";
+```
+
+This will allow your game to properly communicate with the app.
+
+
 ## gameReady() method
 
 Returns whether or not the game has loaded all of the information it needs to (e.g. the currently connected devices & the save data). Your game shouldn't try to interact with Tiny Games while this is false.
