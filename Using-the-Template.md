@@ -1,7 +1,7 @@
 This is a simple guide on what each file means in the game template.
 
 # game.json
-This is the main config file for your game. More info [here](Configuring-game.json)
+This is the main config file for your game. More info [here](Configuring-game.json).
 
 # data.json
 This file may appear once you've run your game and contains any save data you have.
