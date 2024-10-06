@@ -5,7 +5,7 @@ Returns whether or not the game has loaded all of the information it needs to (e
 ### Example
 
 ```js
-if (gameReady()) {
+if (tinyGames.gameReady()) {
   // Start the game
 }
 ```
@@ -28,6 +28,23 @@ Fires once gameReady() is set to true (see above).
 ```js
 window.addEventListener("gameReady", () => {
   // Start the game
+});
+```
+
+### Event properties
+
+None.
+
+
+## gameExiting event
+
+Fires before the game closes. Any save data that hasn't been set yet should be set when this event fires, and anything else that needs to happen before the game closes should happen too.
+
+### Example
+
+```js
+window.addEventListener("gameExiting", () => {
+  tinyGames.setData("lastExitTime", Date.now());
 });
 ```
 
@@ -80,3 +97,88 @@ None.
 ### Return value (AppDevice[])
 
 All of the currently connected AppDevices.
+
+
+## emitToDevice() method
+
+Emits a message to a specified device.
+
+### Example
+
+```js
+if (tinyGames.gameReady()) {
+  tinyGames.emitToDevice(device, "setLevel", 1);
+}
+```
+
+### Parameters
+
+device: AppDevice - The device to emit to.
+
+event: string - The event to emit.
+
+...data: any[] - Any extra information to include.
+
+### Return value
+
+None.
+
+
+## emitToAllDevices() method
+
+Emits a message to all connected devices.
+
+### Example
+
+```js
+if (tinyGames.gameReady()) {
+  tinyGames.emitToAllDevices("setLevel", 1);
+}
+```
+
+### Parameters
+
+event: string - The event to emit.
+
+...data: any[] - Any extra information to include.
+
+### Return value
+
+None.
+
+
+## getData() method
+
+Gets the specified save data.
+
+### Example
+
+```js
+window.addEventListener("gameReady", () => {
+  const playerAchievements = tinyGames.getData("playerAchievements");
+});
+```
+
+### Parameters
+
+key: string - The key for the save data that you want to access.
+
+### Return value (any)
+
+The save data that you requested.
+
+
+## setData() method
+
+Sets a value in the game's save data. This value will be saved in a file automatically, ready for the next time your game is played.
+
+### Example
+
+```js
+tinyGames.setData("highScore", 30);
+```
+
+### Parameters
+
+key: string - The key of the value you want to set.
+value: any - The value you want to set.
