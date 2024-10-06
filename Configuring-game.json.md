@@ -2,7 +2,7 @@ The game.json file is the main config file for your game. It contains informatio
 
 These are the following options available and what they do:
 
-# name
+## name
 The name of your game.
 
 ```json
@@ -11,7 +11,7 @@ The name of your game.
 }
 ```
 
-# author
+## author
 The author of your game (you can add links to socials with the socials option).
 
 ```json
@@ -20,7 +20,7 @@ The author of your game (you can add links to socials with the socials option).
 }
 ```
 
-# description
+## description
 A description of your game.
 
 ```json
@@ -29,7 +29,7 @@ A description of your game.
 }
 ```
 
-# icon
+## icon
 The path to the icon for your game.
 
 ```json
@@ -38,7 +38,7 @@ The path to the icon for your game.
 }
 ```
 
-# thumbnail
+## thumbnail
 The path to the thumbnailfor your game.
 
 ```json
@@ -47,7 +47,7 @@ The path to the thumbnailfor your game.
 }
 ```
 
-# socials
+## socials
 An array of social media links (presumably for the author of the game).
 
 ```json
@@ -58,7 +58,7 @@ An array of social media links (presumably for the author of the game).
 }
 ```
 
-# appRoot
+## appRoot
 The root directory for the app page.
 
 ```json
@@ -67,7 +67,7 @@ The root directory for the app page.
 }
 ```
 
-# webRoot
+## webRoot
 The root directory for the web page.
 
 ```json
