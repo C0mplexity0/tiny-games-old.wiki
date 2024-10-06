@@ -18,5 +18,3 @@ Now you can head to https://github.com/C0mplexity0/tiny-games-template and eithe
 Now you can click the refresh button and it should appear with this screen:
 <br>
 ![Untitled](https://github.com/user-attachments/assets/8af8f1bd-97e4-4771-9c64-11289014023d)
-
-The next page will guide you on how to configure your game with the game.json file.
