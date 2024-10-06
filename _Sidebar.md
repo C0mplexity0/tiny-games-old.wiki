@@ -2,6 +2,6 @@
 
 [Home](Home)
 
-[Setting Up](Setting-Up)
+[Quick Start](Quick-Start)
 
 [Configuring game.json](Configuring-game.json)
