@@ -21,6 +21,8 @@ This is the app API which allows your app code to interact properly with Tiny Ga
 import tinyGames from "/tiny-games/scripts/games/tiny-games.app.mjs";
 ```
 
+Full documentation for the App API script can be seen [here](The-App-API-Script).
+
 ## tiny-games.web.mjs
 This is the web API which allows any connected devices to interact properly with the app. You can import this script like so:
 ```js
